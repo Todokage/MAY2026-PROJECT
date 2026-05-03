@@ -1,0 +1,117 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #33B1FF, #3A5BDB);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    width: 40%;
+    min-width: 420px;
+    background: #EDEDED;
+    padding: 30px 25px;
+    border-radius: 6px;
+}
+
+/* Title */
+#head-text {
+    font-size: 42px;
+    font-weight: 700;
+    color: #3A5BDB;
+    margin-bottom: 25px;
+}
+
+/* Input section */
+#newtask {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* Input */
+#newtask input {
+    width: 75%;
+    height: 45px;
+    padding: 0 10px;
+    border: 2px solid #BAE6FF;
+    border-radius: 6px;
+}
+
+/* Button */
+#push {
+    width: 25%;
+    height: 45px;
+    background: #3A5BDB;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#push:hover {
+    background: #2f49b5;
+}
+
+/* Tasks */
+.tasks {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Task item */
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* Left section */
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Checkbox */
+.task input[type="checkbox"] {
+    cursor: pointer;
+}
+
+/* Text */
+.task span {
+    font-size: 15px;
+}
+
+/* Completed */
+.checked {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Delete button */
+.delete {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background: #f1f1f1;
+}
